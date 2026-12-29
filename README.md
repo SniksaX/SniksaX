@@ -68,7 +68,6 @@ Embeddings (bge-m3, TEI) · llama.cpp · vLLM · Quantisation &amp; GPU sizing �
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sanity/sanity-original.svg" alt="Sanity" width="48" height="48"/> &nbsp;
 </div>
 
-pgvector · Qdrant
 
 ### Infrastructure
 
@@ -81,7 +80,6 @@ pgvector · Qdrant
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" width="48" height="48"/> &nbsp;
 </div>
 
-systemd · iptables · WireGuard · CI/CD
 
 ### Frontend
 
