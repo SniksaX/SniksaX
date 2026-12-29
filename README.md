@@ -1,8 +1,8 @@
 ## Siraj Rahal
 
-Full-stack developer working on applied AI. I build production retrieval systems and
-self-hosted inference infrastructure for organisations that can't send their data to a
-third-party API  and the backend, tooling and interfaces that go with them.
+Backend developer working on applied AI. I build retrieval systems and self-hosted inference
+for organisations that can't send their data to a third-party API, along with the backend,
+tooling and interfaces around them.
 
 [siraj-rg.com](https://siraj-rg.com) · [LinkedIn](https://www.linkedin.com/in/rahalgharbisiraj/) · contact@siraj-rg.com
 
@@ -10,18 +10,21 @@ third-party API  and the backend, tooling and interfaces that go with them.
 
 ### Current work
 
-Rebuilding an internal retrieval stack end to end: three-arm hybrid search over PostgreSQL
-and pgvector, RRF fusion, cross-encoder reranking, all served by self-hosted llama.cpp and
-vLLM. Every change validated against a measured baseline  recall and MRR.
-Alongside it, a deterministic threat scoring engine over Elasticsearch that reads the shape
-of network traffic rather than its volume.
+An internal retrieval stack: three-arm hybrid search over PostgreSQL and pgvector, RRF fusion
+and cross-encoder reranking, served by self-hosted llama.cpp and vLLM. Every change is checked
+against a measured baseline (recall, MRR).
+
+Alongside it, a deterministic alert scoring engine over Elasticsearch that reads the shape of
+network traffic rather than its volume.
 
 ### Selected projects
 
-- **[OpenWard](https://github.com/SniksaX/OpenWard)**  Zone-based Zero Trust Network Access on WireGuard. A Go API running on the gateway owns `wg0.conf` and regenerates it from SQLite; `iptables` enforces six access zones as a one-way mirror.
-- **[cpcode](https://github.com/SniksaX/Cpcode)**  Zero-dependency Go CLI that packages a codebase into a single LLM-optimised context. Concurrent multi-core walk, token estimation, Markdown/XML output, cross-platform clipboard.
-- **[AgenticAI](https://github.com/SniksaX/AgenticAI)**  Python agent that generates and validates documentation with executable examples from source.
-- **[httz](https://github.com/SniksaX/httz)**  Minimal Node.js/TypeScript web framework built on the native `http` module: routing, streams, request parsing.
+- **[Konsolai](https://github.com/SniksaX/Konsolai)**: coding agent in Go, in the browser or the terminal, on local models or API keys. On Linux it tries changes in a sandboxed copy and you approve the result.
+- **[Konsolai Router](https://github.com/SniksaX/konsolai-router)**: LoRA fine-tuning and evaluation of the agent's intent router. 81.9% intent accuracy against 58.5% for keyword rules, on a frozen test set.
+- **[OpenWard](https://github.com/SniksaX/OpenWard)**: zone-based Zero Trust network on WireGuard. A Go API on the gateway owns `wg0.conf`, `iptables` enforces six zones, and device keys are generated in the browser. Optional deterministic monitoring runs in shadow mode.
+- **[cpcode](https://github.com/SniksaX/Cpcode)**: zero-dependency Go CLI that packages a codebase into a single LLM context. Concurrent walk, token estimation, Markdown/XML output, cross-platform clipboard.
+- **[AgenticAI](https://github.com/SniksaX/AgenticAI)**: Python agent that generates and validates documentation with executable examples from source.
+- **[httz](https://github.com/SniksaX/httz)**: minimal Node.js/TypeScript web framework on the native `http` module: routing, streams, request parsing.
 
 ---
 
@@ -38,8 +41,8 @@ of network traffic rather than its volume.
 
 ### AI &amp; Retrieval
 
-RAG · Hybrid search (dense + BM25 + trigram) · Reciprocal Rank Fusion · Cross-encoder reranking ·
-Embeddings (bge-m3, TEI) · llama.cpp · vLLM · Quantisation &amp; GPU sizing · Agents · STT/TTS
+RAG · Hybrid search (dense + full-text + trigram) · Reciprocal Rank Fusion · Cross-encoder reranking ·
+Embeddings (bge-m3, TEI) · llama.cpp · vLLM · Quantisation &amp; GPU sizing · LoRA fine-tuning · Agents · STT/TTS
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48"/> &nbsp;
